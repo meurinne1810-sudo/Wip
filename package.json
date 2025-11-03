@@ -1,0 +1,16 @@
+{
+  "name": "rest-express",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "NODE_ENV=development tsx server/index.ts"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.1",
+    "typescript": "^5.5.4"
+  }
+}
